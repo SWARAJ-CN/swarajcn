@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swaraj CN | Portfolio</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome 6 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Optional: Font Awesome JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"
+        integrity="sha512-0X0pG62hJNN3vP6fQtbDNRsTA70vsK1tnE+bBZ5qTqL0U8nyJlcQFV3ayhtq/Y5cHIzoHmr18bODsPwhj/KgkQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+      
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            overflow-x: hidden;
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -12px rgba(0, 0, 0, 0.1);
+        }
+        .contact-input:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 3px rgba(59,130,246,0.2);
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+
+   
+    <nav class="flex flex-row justify-between w-full h-auto border-b p-5 items-center px-5 md:px-10 bg-white sticky top-0 z-50 shadow-sm">
+        <div class="flex flex-row gap-3 items-center cursor-pointer">
+            <span class="rounded-full flex items-center justify-center shadow-lg h-10 w-10 bg-blue-50 text-blue-600">
+                <i class="fa-solid fa-user"></i>
+            </span>
+            <span class="flex gap-1">
+                <p class="font-bold text-xl">SWARAJ</p>
+                <p class="font-bold text-xl text-gray-500">CN</p>
+            </span>
+        </div>
+        <div class="relative">
+            <input type="checkbox" id="toggle" class="peer hidden" />
+            <label for="toggle" class="cursor-pointer md:hidden block">
+                <p class="peer-checked:hidden text-2xl hover:scale-105 transition-all duration-300">
+                    <i class="fa-solid fa-bars"></i>
+                </p>
+                <p class="hidden peer-checked:block text-2xl hover:scale-105 transition-all duration-300">
+                    <i class="fa-solid fa-xmark"></i>
+                </p>
+            </label>
+            <div
+                class="hidden peer-checked:flex md:flex flex-col md:flex-row gap-4 absolute right-0 top-12 md:static bg-white p-5 md:p-0 shadow-lg md:shadow-none rounded-lg z-50 w-40 md:w-auto">
+                <a href="#home" class="cursor-pointer transition-all hover:text-blue-600 font-medium">Home</a>
+                <a href="#about" class="cursor-pointer transition-all hover:text-blue-600 font-medium">About</a>
+                <a href="#skills" class="cursor-pointer transition-all hover:text-blue-600 font-medium">Skills</a>
+                <a href="#projects" class="cursor-pointer transition-all hover:text-blue-600 font-medium">Projects</a>
+                <a href="#contact" class="cursor-pointer transition-all hover:text-blue-600 font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+  
+    <section id="home" class="w-full h-auto flex flex-col md:flex-row py-8 px-5 md:px-10">
+        <div class="md:w-[50%] h-auto flex items-center justify-center mt-5">
+            <span class="flex flex-col gap-1">
+                <p class="text-3xl md:text-5xl font-bold text-blue-500">SWARAJ CN</p>
+                <p class="md:pl-32 text-sm text-gray-500"><i class="fa-solid fa-location-dot"></i> Kasaragod, India</p>
+                <span class="py-5">
+                    <p class="w-full md:w-96 text-justify text-gray-600 leading-relaxed">
+                        I am a BCA graduate specializing in Computer Software Engineering from Kannur University,
+                        currently working as a MERN Stack Intern at Luminar Technolab. Passionate about building robust web experiences.
+                    </p>
+                </span>
+            </span>
+        </div>
+        <div class="md:w-[50%] h-80 items-center flex justify-center">
+            <div class="rounded-full h-52 w-52 overflow-hidden shadow-lg group border-4 border-blue-100">
+                <img src="./person.avif" alt="Swaraj CN profile"
+                    class="object-cover h-full w-full group-hover:scale-105 cursor-pointer transition-all duration-300">
+            </div>
+        </div>
+    </section>
+
+    
+    <div class="flex flex-row justify-center items-center py-5 gap-3 md:gap-5">
+        <a href="#contact"
+            class="border px-6 py-2 rounded-2xl cursor-pointer shadow-md transition-all duration-300 font-medium bg-black text-white hover:bg-white hover:text-black">Hire Me</a>
+        <a href="#"
+            class="border px-6 py-2 rounded-2xl cursor-pointer shadow-md transition-all duration-300 font-medium hover:bg-black hover:text-white"
+            download="Swaraj_CV.pdf"> Download CV <i class="fa-solid fa-download ml-1"></i></a>
+    </div>
+
+
+    <div id="about" class="w-full flex items-center mt-8 px-5 md:px-10">
+        <p class="text-2xl font-bold text-gray-700 border-l-4 border-blue-500 pl-3">About Me !</p>
+    </div>
+    <section class="flex md:flex-row flex-col w-full h-auto px-5 md:px-10 gap-6">
+        <div class="md:w-[50%] h-auto">
+            <p class="w-full text-justify py-5 text-gray-700 leading-relaxed">
+                I am a BCA graduate specializing in Computer Software Engineering from Kannur University, currently
+                working as a MERN Stack Intern at Luminar Technolab. I have hands-on experience in building full-stack web applications using MERN STACK with a strong focus
+                on backend development and API design. I am also trained in Machine Learning and Ethical Hacking, which helps me build secure and scalable
+                applications.
+            </p>
+            <div class="w-full flex flex-wrap px-0 gap-2 mt-2">
+                <span class="border px-4 py-1.5 rounded-full text-sm bg-gray-50 hover:bg-gray-200 cursor-pointer transition-all duration-300">HTML</span>
+                <span class="border px-4 py-1.5 rounded-full text-sm bg-gray-50 hover:bg-gray-200 cursor-pointer transition-all duration-300">CSS</span>
+                <span class="border px-4 py-1.5 rounded-full text-sm bg-gray-50 hover:bg-gray-200 cursor-pointer transition-all duration-300">BOOTSTRAP</span>
+                <span class="border px-4 py-1.5 rounded-full text-sm bg-gray-50 hover:bg-gray-200 cursor-pointer transition-all duration-300">TAILWIND CSS</span>
+                <span class="border px-4 py-1.5 rounded-full text-sm bg-gray-50 hover:bg-gray-200 cursor-pointer transition-all duration-300">JAVASCRIPT</span>
+                <span class="border px-4 py-1.5 rounded-full text-sm bg-gray-50 hover:bg-gray-200 cursor-pointer transition-all duration-300">REACT</span>
+                <span class="border px-4 py-1.5 rounded-full text-sm bg-gray-50 hover:bg-gray-200 cursor-pointer transition-all duration-300">3 JS</span>
+                <span class="border px-4 py-1.5 rounded-full text-sm bg-gray-50 hover:bg-gray-200 cursor-pointer transition-all duration-300">ANGULAR</span>
+            </div>
+        </div>
+
+        <div class="md:w-[50%] h-auto md:pl-6">
+            <span class="flex items-center font-semibold text-slate-500 text-lg mb-2">
+                <i class="fa-regular fa-building-columns mr-2"></i> EDUCATION
+            </span>
+            <div class="w-full flex flex-col gap-4">
+               <span class="flex flex-col md:flex-row md:gap-2 gap-1"> 
+                    <span class="flex flex-row gap-2 items-center"><i class="fa-solid fa-user-graduate text-blue-500"></i> <p class="font-semibold text-sm md:text-base">St. Jude's Arts & Science College</p></span>
+                    <span class="text-gray-500 text-sm">| Kannur University | 2023-26</span>
+               </span>
+               <span><p class="font-semibold text-md">BACHELOR OF COMPUTER APPLICATIONS (BCA)</p></span>
+                <div class="w-full flex flex-wrap gap-2">
+                    <span class="border px-3 py-1 rounded-full text-xs bg-gray-50">SOFTWARE ENGINEERING</span>
+                    <span class="border px-3 py-1 rounded-full text-xs bg-gray-50">ALGORITHM</span>
+                    <span class="border px-3 py-1 rounded-full text-xs bg-gray-50">DATA STRUCTURE</span>
+                    <span class="border px-3 py-1 rounded-full text-xs bg-gray-50">OPERATING SYSTEM</span>
+                </div>
+
+                <span class="flex flex-col md:flex-row md:gap-2 gap-1 mt-2"> 
+                    <span class="flex flex-row gap-2 items-center"><i class="fa-solid fa-laptop-code text-blue-500"></i> <p class="font-semibold text-sm md:text-base">LUMINAR TECHNOLAB</p></span>
+                    <span class="text-gray-500 text-sm">| MERN Internship | 2026</span>
+                </span>
+               <span><p class="font-semibold text-md">MERN STACK DEVELOPMENT</p></span>
+                <div class="w-full flex flex-wrap gap-2">
+                    <span class="border px-3 py-1 rounded-full text-xs bg-gray-50">REACT JS</span>
+                    <span class="border px-3 py-1 rounded-full text-xs bg-gray-50">NODE JS</span>
+                    <span class="border px-3 py-1 rounded-full text-xs bg-gray-50">EXPRESS JS</span>
+                    <span class="border px-3 py-1 rounded-full text-xs bg-gray-50">MONGODB</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <div id="skills" class="w-full flex items-center mt-14 px-5 md:px-10">
+        <p class="text-2xl font-bold text-gray-700 border-l-4 border-blue-500 pl-3">Technical & Professional Skills</p>
+    </div>
+
+    <section class="w-full h-auto px-5 md:px-10 py-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          
+            <div class="bg-gray-50 rounded-2xl p-6 shadow-sm border border-gray-100 skill-card transition-all duration-300">
+                <div class="flex items-center gap-3 mb-5">
+                    <i class="fa-solid fa-code text-2xl text-blue-500"></i>
+                    <h3 class="text-xl font-bold text-gray-800">Frontend Development</h3>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium flex items-center gap-2"><i class="fa-brands fa-html5 text-orange-600"></i> HTML5</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium flex items-center gap-2"><i class="fa-brands fa-css3-alt text-blue-600"></i> CSS3</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium flex items-center gap-2"><i class="fa-brands fa-js text-yellow-500"></i> JavaScript (ES6+)</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium flex items-center gap-2"><i class="fa-brands fa-react text-blue-400"></i> React.js</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium"><i class="fa-brands fa-angular text-red-600 mr-1"></i> Angular</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium"><i class="fa-brands fa-bootstrap text-purple-600 mr-1"></i> Bootstrap/Tailwind</span>
+                </div>
+            </div>
+
+            <div class="bg-gray-50 rounded-2xl p-6 shadow-sm border border-gray-100 skill-card transition-all duration-300">
+                <div class="flex items-center gap-3 mb-5">
+                    <i class="fa-solid fa-server text-2xl text-green-600"></i>
+                    <h3 class="text-xl font-bold text-gray-800">Backend & Database</h3>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium"><i class="fa-brands fa-node text-green-700 mr-1"></i> Node.js</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium"><i class="fa-solid fa-charging-station text-gray-700 mr-1"></i> Express.js</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium"><i class="fa-solid fa-database text-green-800 mr-1"></i> MongoDB</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium"><i class="fa-solid fa-database text-blue-700 mr-1"></i> MySQL</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium"><i class="fa-solid fa-key text-amber-600 mr-1"></i> JWT / Auth</span>
+                </div>
+            </div>
+
+            <div class="bg-gray-50 rounded-2xl p-6 shadow-sm border border-gray-100 skill-card transition-all duration-300">
+                <div class="flex items-center gap-3 mb-5">
+                    <i class="fa-solid fa-shield-haltered text-2xl text-red-500"></i>
+                    <h3 class="text-xl font-bold text-gray-800">Security & Tools</h3>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium"><i class="fa-solid fa-shield text-green-600 mr-1"></i> Ethical Hacking</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium"><i class="fa-solid fa-brain text-purple-600 mr-1"></i> Machine Learning</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium"><i class="fa-brands fa-git-alt text-orange-700 mr-1"></i> Git/GitHub</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium"><i class="fa-solid fa-cloud text-sky-500 mr-1"></i> REST APIs</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium"><i class="fa-solid fa-terminal text-gray-700 mr-1"></i> VSCode / Postman</span>
+                </div>
+            </div>
+
+            <div class="bg-gray-50 rounded-2xl p-6 shadow-sm border border-gray-100 skill-card transition-all duration-300">
+                <div class="flex items-center gap-3 mb-5">
+                    <i class="fa-solid fa-handshake text-2xl text-indigo-500"></i>
+                    <h3 class="text-xl font-bold text-gray-800">Professional Strengths</h3>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium">Problem Solving</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium">Team Collaboration</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium">Agile Methodologies</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium">Communication</span>
+                    <span class="bg-white px-4 py-2 rounded-full shadow-sm text-sm font-medium">Fast Learner</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="projects" class="w-full flex items-center mt-6 px-5 md:px-10">
+        <p class="text-2xl font-bold text-gray-700 border-l-4 border-blue-500 pl-3">Featured Projects</p>
+    </div>
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 px-5 md:px-10 py-8">
+        <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100">
+            <div class="h-40 bg-gradient-to-br from-blue-400 to-indigo-600 flex items-center justify-center">
+                <i class="fa-solid fa-cart-shopping text-5xl text-white opacity-80"></i>
+            </div>
+            <div class="p-5">
+                <h4 class="font-bold text-xl mb-2">E-Commerce Backend</h4>
+                <p class="text-gray-600 text-sm">RESTful API with Node, Express, MongoDB with JWT authentication & product management.</p>
+                <div class="flex gap-2 mt-3">
+                    <span class="text-xs bg-gray-100 px-2 py-1 rounded">Node.js</span>
+                    <span class="text-xs bg-gray-100 px-2 py-1 rounded">MongoDB</span>
+                    <span class="text-xs bg-gray-100 px-2 py-1 rounded">JWT</span>
+                </div>
+            </div>
+        </div>
+        <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100">
+            <div class="h-40 bg-gradient-to-br from-green-400 to-teal-500 flex items-center justify-center">
+                <i class="fa-solid fa-notes-medical text-5xl text-white opacity-80"></i>
+            </div>
+            <div class="p-5">
+                <h4 class="font-bold text-xl mb-2">Healthcare Dashboard</h4>
+                <p class="text-gray-600 text-sm">React + Tailwind dashboard with dynamic charts, patient management and appointment scheduler.</p>
+                <div class="flex gap-2 mt-3">
+                    <span class="text-xs bg-gray-100 px-2 py-1 rounded">React</span>
+                    <span class="text-xs bg-gray-100 px-2 py-1 rounded">Tailwind</span>
+                    <span class="text-xs bg-gray-100 px-2 py-1 rounded">Chart.js</span>
+                </div>
+            </div>
+        </div>
+        <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100">
+            <div class="h-40 bg-gradient-to-br from-purple-400 to-pink-500 flex items-center justify-center">
+                <i class="fa-solid fa-robot text-5xl text-white opacity-80"></i>
+            </div>
+            <div class="p-5">
+                <h4 class="font-bold text-xl mb-2">AI Sentiment Analyzer</h4>
+                <p class="text-gray-600 text-sm">Python based ML model for sentiment classification integrated with Flask API demo.</p>
+                <div class="flex gap-2 mt-3">
+                    <span class="text-xs bg-gray-100 px-2 py-1 rounded">Python</span>
+                    <span class="text-xs bg-gray-100 px-2 py-1 rounded">Flask</span>
+                    <span class="text-xs bg-gray-100 px-2 py-1 rounded">Scikit-learn</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="contact" class="w-full flex items-center mt-8 px-5 md:px-10">
+        <p class="text-2xl font-bold text-gray-700 border-l-4 border-blue-500 pl-3">Let's Connect</p>
+    </div>
+    <section class="flex flex-col md:flex-row gap-10 px-5 md:px-10 py-10 bg-gray-50 rounded-3xl my-8 mx-5 md:mx-10 shadow-sm">
+        <div class="md:w-1/2 space-y-6">
+            <h3 class="text-3xl font-bold text-gray-800">Get in touch</h3>
+            <p class="text-gray-600">I'm currently looking for new opportunities, freelance work or just a chat. Feel free to reach out!</p>
+            <div class="flex flex-col gap-4">
+                <div class="flex items-center gap-4">
+                    <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <span class="text-gray-700">swaraj.cn@example.com</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <span class="text-gray-700">+91 98765 43210</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </div>
+                    <span class="text-gray-700">linkedin.com/in/swaraj-cn</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+                    <span class="text-gray-700">github.com/swarajcn</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="md:w-1/2 bg-white p-6 rounded-2xl shadow-md">
+            <h4 class="text-xl font-semibold mb-4">Send a message</h4>
+            <form action="#" method="post" class="flex flex-col gap-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="Your Name" class="border border-gray-300 rounded-xl px-4 py-2 contact-input transition-all">
+                    <input type="email" placeholder="Email Address" class="border border-gray-300 rounded-xl px-4 py-2 contact-input transition-all">
+                </div>
+                <input type="text" placeholder="Subject" class="border border-gray-300 rounded-xl px-4 py-2 contact-input transition-all">
+                <textarea rows="4" placeholder="Your message..." class="border border-gray-300 rounded-xl px-4 py-2 contact-input transition-all resize-none"></textarea>
+                <button type="submit" class="bg-black text-white font-medium py-2 rounded-xl hover:bg-blue-600 transition-all duration-300 flex items-center justify-center gap-2"><i class="fa-regular fa-paper-plane"></i> Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    
+    <footer class="bg-gray-900 text-gray-300 mt-12 pt-10 pb-6 px-5 md:px-10">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6 border-b border-gray-800 pb-8">
+            <div class="flex items-center gap-2">
+                <span class="rounded-full bg-blue-600 h-9 w-9 flex items-center justify-center shadow-lg">
+                    <i class="fa-solid fa-user text-white"></i>
+                </span>
+                <span class="font-bold text-xl text-white">SWARAJ CN</span>
+                <span class="text-sm text-gray-400">| MERN Developer</span>
+            </div>
+            <div class="flex gap-6 text-xl">
+                <a href="#" class="hover:text-blue-400 transition-colors"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="hover:text-blue-400 transition-colors"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="hover:text-blue-400 transition-colors"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="hover:text-blue-400 transition-colors"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <div class="flex flex-wrap gap-4 text-sm">
+                <a href="#home" class="hover:text-white transition">Home</a>
+                <a href="#about" class="hover:text-white transition">About</a>
+                <a href="#skills" class="hover:text-white transition">Skills</a>
+                <a href="#projects" class="hover:text-white transition">Projects</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+            </div>
+        </div>
+        <div class="flex flex-col md:flex-row justify-between items-center mt-6 text-sm text-gray-500">
+            <p>&copy; 2026 Swaraj CN — Built with <i class="fa-solid fa-heart text-red-500"></i> using TailwindCSS.</p>
+            <p class="mt-2 md:mt-0"><i class="fa-regular fa-registered"></i> All rights reserved | Kasaragod, India</p>
+        </div>
+    </footer>
+</body>
+
+</html>
